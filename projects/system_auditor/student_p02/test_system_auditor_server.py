@@ -6,7 +6,7 @@ import checks
 from system_auditor_server import create_app
 
 
-# TODO: Create app(fake_system), client(app), and definition fixtures here.
+# TODO: Create app(), client(app), and definition fixtures here.
 # Use the music library server tests as a model.
 
 

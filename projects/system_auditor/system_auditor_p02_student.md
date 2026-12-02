@@ -169,14 +169,14 @@ server from a terminal and launch `System Auditor: Client`.
 | Concepts                                        | Prior work                                                                            |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------- |
 | The audit, check, and report classes            | [System Auditor Part 1](system_auditor_p01_student.md)                                |
-| HTTP methods, status codes, and JSON            | [HTTP Review](../../web_http/notes/http_review.md)                           |
-| Flask applications, routes, and JSON responses  | [Introduction to Flask](../../flask_orm/notes/flask_simple_intro.md)         |
-| Testing Flask applications and HTTP clients     | [Testing Flask with pytest](../../flask_orm/notes/flask_testing_w_pytest.md) |
-| HTTPX requests, timeouts, and error handling    | [HTTPX Clients](../../web_http/notes/httpx_python_http_clients.md)           |
-| A Flask API server with a matching HTTPX client | [music_library_server](../../flask_orm/demo/music_library_server/)           |
-| Git commits and tags                            | [Git: Just Enough](../../git/notes/git_just_enough.md)                       |
+| HTTP methods, status codes, and JSON            | [HTTP Review](../../subjects/web_http/notes/http_review.md)                           |
+| Flask applications, routes, and JSON responses  | [Introduction to Flask](../../subjects/flask_orm/notes/flask_simple_intro.md)         |
+| Testing Flask applications and HTTP clients     | [Testing Flask with pytest](../../subjects/flask_orm/notes/flask_testing_w_pytest.md) |
+| HTTPX requests, timeouts, and error handling    | [HTTPX Clients](../../subjects/web_http/notes/httpx_python_http_clients.md)           |
+| A Flask API server with a matching HTTPX client | [music_library_server](../../subjects/flask_orm/demo/music_library_server/)           |
+| Git commits and tags                            | [Git: Just Enough](../../subjects/git/notes/git_just_enough.md)                       |
 
-Use the [music library server](../../flask_orm/demo/music_library_server/)
+Use the [music library server](../../subjects/flask_orm/demo/music_library_server/)
 as a model for the Flask app, HTTP client, test fixtures, and project layout.
 
 ## Requirements
@@ -406,8 +406,8 @@ tests replace `audit_client.httpx.post` with a fake function.
 
 The skeleton tests intentionally fail until completed. Finish the arrange, act,
 and assert steps, then replace each `pytest.fail()` marker. As you work, run
-the tests you have completed. See [Pytest notes](../../testing_pytest/notes/pytest.md)
-and [Testing Flask with pytest](../../flask_orm/notes/flask_testing_w_pytest.md)
+the tests you have completed. See [Pytest notes](../../subjects/testing_pytest/notes/pytest.md)
+and [Testing Flask with pytest](../../subjects/flask_orm/notes/flask_testing_w_pytest.md)
 for how to select a test file or individual test. After completing all tests,
 run the full suite with the command above.
 
@@ -416,9 +416,9 @@ run the full suite with the command above.
 ##### Fixtures
 
 Write the `app`, `client`, and `definition` fixtures, following the
-[music library server tests](../../flask_orm/demo/music_library_server/tests/test_music_library_server.py).
-Use `fake_system` in `app`; have `definition` return a fresh definition that
-passes the fake measurements.
+[music library server tests](../../subjects/flask_orm/demo/music_library_server/tests/test_music_library_server.py).
+
+
 
 ##### `test_status`
 
