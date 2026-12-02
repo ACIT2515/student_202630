@@ -278,7 +278,7 @@ The server has no login, so run it only on your own computer. It must listen on
 In `audit_client.py`, define `TIMEOUT_SECONDS = 5.0`, `AuditClient`,
 `load_json()`, `format_result()`, and `main()`. Do not import Part 1 classes.
 
-`AuditClient(host)` stores the host's `name` and `url`. Its
+`AuditClient(name, url)` stores the host's `name` and `url`. Its
 `audit(definition)` method sends a POST request to `self.url + "/api/audit"`
 with `json=definition` and `timeout=TIMEOUT_SECONDS`. It calls
 `raise_for_status()` before reading the response JSON, then returns a new host
